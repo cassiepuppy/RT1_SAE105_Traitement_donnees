@@ -18,6 +18,6 @@ len_tot = 0
 for i in range(1, len(bands)-1):
     len_tot += int(bands[i][4])
     print(len_tot)
-avg_len=format(len_tot/len(bands), )
+avg_len=len_tot//len(bands)
 
 print(avg_len)

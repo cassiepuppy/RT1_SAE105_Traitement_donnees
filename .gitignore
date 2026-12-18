@@ -335,5 +335,5 @@ auto/*
 #*Notes.bib
 
 # Remove data files (large files)
-#*.csv
-#*.gz
+*.csv
+*.gz

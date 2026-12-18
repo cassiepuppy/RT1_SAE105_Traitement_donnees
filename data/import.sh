@@ -3,9 +3,10 @@
 #
 # Importing and pre-processing the csv files into a simpler dataset
 #
+### Source : https://meteo.data.gouv.fr/datasets/donnees-climatologiques-de-base-quotidiennes
+#
 shopt -u nullglob
 
-#wget https://www.data.gouv.fr/api/1/datasets/r/40c47eaf-09
 
 ### Import des jeux de données
 DATA=(

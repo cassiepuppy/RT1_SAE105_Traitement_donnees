@@ -8,13 +8,10 @@ Ce répertoire contient les données de projet de la SAÉ 1.05 - Traitement des 
 **Objectif** : Utiliser les données de pluviométrie de Météo-France pour établir une carte des zones les plus pluvieuses.
 **Variables** : Plage de temps, Zone géographique
 
-## Membres :
+### Membres :
 - Cassiopée Flamant-Viette
 - Ali Lahnin
 
-### Structure du répertoire :
-
-### 
 
 ## Licence
 Ce projet est licencé sous la GNU General Public License v3.0

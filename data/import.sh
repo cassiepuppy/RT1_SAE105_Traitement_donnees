@@ -29,5 +29,3 @@ do
     rm ${file%.csv.gz}.csv
 done
 
-
-

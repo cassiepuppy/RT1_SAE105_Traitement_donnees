@@ -17,4 +17,3 @@ Ce répertoire contient les données de projet de la SAÉ 1.05 - Traitement des 
 Ce projet est licencé sous la GNU General Public License v3.0
 
 2026-2027 - BUT R&T - IUT Dijon-Auxerre
-

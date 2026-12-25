@@ -11,12 +11,14 @@ import matplotlib.pyplot as plt
 ### Importing data from csv file
 
 data = []
+file_list = ["../data/processed_Q_21_previous-1950-2024_RR-T-Vent.csv"]
 
 def import_csv(file_list):
-    with open(file_list,newline='') as csvfile:
-        reader=csv.reader(csvfile,delimiter=';')
-        for row in reader:
-            data.append(row)
+    for file in file_list:
+        with open(file,newline='') as csvfile:
+            reader=csv.reader(csvfile,delimiter=';')
+            for row in reader:
+                data.append(row)
         
 ### Defining file source depending on area and time scale
 

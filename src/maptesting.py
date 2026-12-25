@@ -28,7 +28,7 @@ def dict_formatting(list):
     stat_list = {}
     for line in list:
 #        stat_list.setdefault(line[0], {"lat" :float(line[1]),"long": float(line[2]), "date" :})
-    stat_list.setdefault(line[0], [float(line[1]),float(line[2])])
+        stat_list.setdefault(line[0], [float(line[1]),float(line[2])])
     print(stat_list)
     return stat_list
 
